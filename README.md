@@ -4,8 +4,9 @@
 
 **Computer Science & Engineering Student @ VIT Vellore | AI/ML, LLMs & Systems Enthusiast**
 
-*Hyderabad, Telangana, India*
+*Hyderabad, Telangana & Vellore, Tamil Nadu, India*
 
+[![Portfolio](https://img.shields.io/badge/Portfolio-00C7B7?style=for-the-badge&logo=netlify&logoColor=white)](https://namish-garimella-protfolio-119a2b.netlify.app/)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/namish-garimella-79b516321)
 [![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/NAMISH1812)
 [![LeetCode](https://img.shields.io/badge/LeetCode-FFA116?style=for-the-badge&logo=leetcode&logoColor=black)](https://leetcode.com/u/NAMISH2006/)
@@ -70,6 +71,7 @@ I'm a third-year **B.Tech Computer Science & Engineering** student at **Vellore 
 
 ## 🔗 Connect With Me
 
+- **Portfolio:** [namish-garimella-protfolio-119a2b.netlify.app](https://namish-garimella-protfolio-119a2b.netlify.app/)
 - **LinkedIn:** [namish-garimella-79b516321](https://www.linkedin.com/in/namish-garimella-79b516321)
 - **GitHub:** [NAMISH1812](https://github.com/NAMISH1812)
 - **LeetCode:** [NAMISH2006](https://leetcode.com/u/NAMISH2006/)
